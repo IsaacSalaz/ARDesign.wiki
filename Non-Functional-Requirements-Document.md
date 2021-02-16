@@ -1,4 +1,4 @@
-# Non-Functional Requirements
+# Non-Functional Requirements for ARDesign App
 
 | ID  | Requirement | Priority | Comment |
 |---  | ---         | ---      | ---     |
