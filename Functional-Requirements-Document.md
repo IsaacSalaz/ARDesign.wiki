@@ -13,7 +13,7 @@
 |9| User should be able to add 3D models to specified folder| Medium| will store models for use later|
 |10| User should be able to add 3D models to scanned room| High| creates layout with this|
 |11| User should be able to store created layouts| High| none|
-|12| User should be able to edit stored layouts| High| none|
+|12| User should be able to edit stored layouts| High| change models, change positions, change dimensions|
 |13| User should be able to delete stored layouts| Medium| none|
 |14| User should be able to view all stored layouts| Medium| none|
 |15| User should be able to group layouts together| Medium| can group layouts to keep rooms within the same building together|
