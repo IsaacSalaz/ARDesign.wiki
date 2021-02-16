@@ -1,4 +1,4 @@
-# Functional Requirements 
+# Functional Requirements for ARDesign App
 
 | ID  | Requirement | Priority | Comment |
 | --- | ---         | ---      | ---     |
