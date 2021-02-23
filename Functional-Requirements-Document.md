@@ -21,8 +21,11 @@
 |17| User should be able to upload personal 3D models| High| none|
 |18| User should be able to re-size 3D models| High| none|
 |19| User should be able to contact tech support agent| medium| none|
-|20| User should be able to upgrade account plan| High| basic account only comes with limited storage for layouts, models, no ability to upload personal models|
+|20| User should be able to upgrade account plan| High| basic account only comes with limited storage for layouts, models, sharing, no ability to upload personal models|
 |21| User should be able to share layouts with other users| medium| none|
 |22| User should be able to share models with other users| medium| none|
 |23| User should be able to view all stored 3D Models| medium| none|
 |24| User should be able to view all created building| medium| view groups of layouts|
+|25| User should be able to save models| high| none|
+|26| User should be able to delete created buildings| high| none|
+|27| User should be able to verify their account upgrade| high| they can see if they have access to more features|
