@@ -2,7 +2,7 @@
 
 [Functional Requirements Document](https://github.com/IsaacSalaz/ARDesign/wiki/Functional-Requirements-Document)
 
-[Original Use-Case Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Use-Case-Diagram)
+[Original Use-Case Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Original-Use-Case-Diagram)
 
 [Improved Use-Case Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Improved-Use-Case-Diagram)
 
