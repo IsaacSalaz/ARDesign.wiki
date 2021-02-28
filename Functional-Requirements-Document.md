@@ -30,3 +30,4 @@
 |26| User should be able to delete created buildings| high| none - includes #24|
 |27| User should be able to verify their account upgrade| high| they can see if they have access to more features|
 |28| User should be able to share buildings with other users | medium | none|
+|29| User should be able to logout of their account| high | none|
