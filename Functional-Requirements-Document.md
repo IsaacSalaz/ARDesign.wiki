@@ -31,3 +31,5 @@
 |27| User should be able to verify their account upgrade| high| they can see if they have access to more features|
 |28| User should be able to share buildings with other users | medium | none|
 |29| User should be able to logout of their account| high | none|
+|30| User should be able to cancel a scan| high| includes #6|
+|31| User should be able to choose their user type| high| extends #1|
