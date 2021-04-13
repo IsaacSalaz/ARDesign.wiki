@@ -10,5 +10,9 @@
 
 [Non-Functional Requirements Document](https://github.com/IsaacSalaz/ARDesign/wiki/Non-Functional-Requirements-Document)
 
+[Registration Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Registration-Sequence-Diagram)
+
+[Login Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Login-Sequence-Diagram)
+
 [Model Upload Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Model-Upload-Sequence-Diagram)
 
