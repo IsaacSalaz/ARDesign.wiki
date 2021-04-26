@@ -19,7 +19,7 @@
 |15| User should be able to group layouts together| Medium| can group layouts to keep rooms within the same building together - includes #14|
 |16| User should be able to delete stored 3D models| High| includes #23|
 |17| User should be able to upload personal 3D models| High| none|
-|18| User should be able to re-size 3D models| High| extends #10|
+|18| User should be able to re-size 3D models| High| includes #10|
 |19| User should be able to contact tech support agent| medium| none|
 |20| User should be able to upgrade account plan| High| basic account only comes with limited storage for layouts, models, sharing, no ability to upload personal models - includes #1 & #4|
 |21| User should be able to share layouts with other users| medium| none|
