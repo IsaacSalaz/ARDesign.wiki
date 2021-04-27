@@ -16,3 +16,30 @@
 
 [Model Upload Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Model-Upload-Sequence-Diagram)
 
+[Contact Tech Support Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Contact-Tech-Support-Sequence-Diagram)
+
+[Delete Account Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Delete-Account-Sequence-Diagram)
+
+[Editing Account Info Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Editing-Account-Info-Sequence-Diagram)
+
+[Logout Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Logout-Sequence-Diagram)
+
+[Scan Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Scan-Sequence-Diagram)
+
+[Searching for Models Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Searching-for-Models-Sequence-Diagram)
+
+[Sharing Buildings Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Sharing-Buildings-Sequence-Diagram)
+
+[Sharing Layouts Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Sharing-Layouts-Sequence-Diagram)
+
+[Sharing Models Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Sharing-Models-Sequence-Diagram)
+
+[Storing Layouts Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Storing-Layouts-Sequence-Diagram)
+
+[Verifying Membership Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Verifying-Membership-Sequence-Diagram)
+
+[View Buildings Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/View-Buildings-Sequence-Diagram)
+
+[View Created Layouts Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/View-Created-Layouts-Sequence-Diagram)
+
+[View Stored Models Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/View-Stored-Models-Sequence-Diagram)
