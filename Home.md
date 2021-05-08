@@ -10,6 +10,8 @@
 
 [Non-Functional Requirements Document](https://github.com/IsaacSalaz/ARDesign/wiki/Non-Functional-Requirements-Document)
 
+Some sequence diagrams have multiple functional requirements included within them due to various includes and extends. 
+
 [Registration Sequence Diagram - This diagram also incorporates functional requirements 20 & 31](https://github.com/IsaacSalaz/ARDesign/wiki/Registration-Sequence-Diagram)
 
 [Login Sequence Diagram](https://github.com/IsaacSalaz/ARDesign/wiki/Login-Sequence-Diagram)
